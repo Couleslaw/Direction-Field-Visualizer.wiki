@@ -12,7 +12,7 @@
 
 ![image2](images/gnuplot_parez.svg)
 
-|     $y'(x)$     | $\tan(x+y+\cos(x*y))$ |
+|     $y'(x)$     | $\tan(x+y+\cos(xy))$ |
 | :-------------: | :-------------------: |
 | Numer of arrows |          85           |
 |  Arrow length   |           8           |
@@ -23,7 +23,7 @@
 ---
 
 ![image3](images/turbo_tan.svg)
-| $y'(x)$ | $tan(x*y)$ |
+| $y'(x)$ | $\tan(xy)$ |
 | :-------------: | :-------------------: |
 | Numer of arrows | 71 |
 | Arrow length | 15 |
@@ -35,7 +35,7 @@
 
 ![image4](images/gray_tancos.svg)
 
-|     $y'(x)$     | $\tan(x\cdot y\cdot\cos(x))$ |
+|     $y'(x)$     | $\tan(xy\cdot\cos(x))$ |
 | :-------------: | :--------------------------: |
 | Numer of arrows |              86              |
 |  Arrow length   |              8               |
@@ -47,7 +47,7 @@
 
 ![image5](images/prism_logtan.svg)
 
-|     $y'(x)$     | $\log(\operatorname{abs}(\tan(x*y))$ |
+|     $y'(x)$     | $\log(\mathop{\text{abs}}(\tan(xy))$ |
 | :-------------: | :----------------------------------: |
 | Numer of arrows |                  73                  |
 |  Arrow length   |                  13                  |
