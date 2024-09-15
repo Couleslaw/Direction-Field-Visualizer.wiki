@@ -30,7 +30,7 @@
 - This is on by default, but can be toggled off using the `Color by curvature` checkbox
 - There are many different color schemes to choose from, I encourage you to try them all
 - By changing the `Color contrast` slider, you can change the contrast of the colors. Lower values mean that even slight changes in curvature will result in a change in color.
-- Some color schemes are showcased in the [gallery](gallery.md)
+- Some color schemes are showcased in the [gallery](gallery)
 
 ### Drawing a tangent line at cursor position
 
