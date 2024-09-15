@@ -1,0 +1,11 @@
+| Key Combination | Action                                                                 |
+| :-------------: | ---------------------------------------------------------------------- |
+|     `Enter`     | Confirm the differential equation                                      |
+|    `Ctrl+S`     | Save the figure                                                        |
+|   `Alt+Left`    | Decrease arrows by 5                                                   |
+|   `Alt+Right`   | Increase arrows by 5                                                   |
+|     `Alt+T`     | Change focus to 'Trace line width' slider                              |
+|     `Alt+C`     | Change focus to 'Color contrast' slider                                |
+|     `Alt+A`     | Cycle focus between 'Arrow length' and 'Arrow width' sliders           |
+|     `Alt+M`     | Cycle focus between 'Mouse line length' and 'Mouse line width' sliders |
+|    `Ctrl+M`     | Toggle 'Mouse line' on and off                                         |
