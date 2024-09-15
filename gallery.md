@@ -13,21 +13,21 @@
 ![image2](images/gnuplot_parez.svg)
 
 |     $y'(x)$     | $\tan(x+y+\cos(xy))$ |
-| :-------------: | :-------------------: |
-| Numer of arrows |          85           |
-|  Arrow length   |           8           |
-|   Arrow width   |          15           |
-| Color contrast  |           9           |
-|    Colormap     |        gnuplot        |
+| :-------------: | :------------------: |
+| Numer of arrows |          85          |
+|  Arrow length   |          8           |
+|   Arrow width   |          15          |
+| Color contrast  |          9           |
+|    Colormap     |       gnuplot        |
 
 ---
 
 ![image3](images/turbo_tan.svg)
 | $y'(x)$ | $\tan(xy)$ |
 | :-------------: | :-------------------: |
-| Numer of arrows | 71 |
-| Arrow length | 15 |
-| Arrow width | 8 |
+| Numer of arrows | 97 |
+| Arrow length | 20 |
+| Arrow width | 9 |
 | Color contrast | 5 |
 | Colormap | turbo |
 
@@ -36,12 +36,12 @@
 ![image4](images/gray_tancos.svg)
 
 |     $y'(x)$     | $\tan(xy\cdot\cos(x))$ |
-| :-------------: | :--------------------------: |
-| Numer of arrows |              86              |
-|  Arrow length   |              8               |
-|   Arrow width   |              15              |
-| Color contrast  |              8               |
-|    Colormap     |             gray             |
+| :-------------: | :--------------------: |
+| Numer of arrows |           86           |
+|  Arrow length   |           8            |
+|   Arrow width   |           15           |
+| Color contrast  |           8            |
+|    Colormap     |          gray          |
 
 ---
 
@@ -93,18 +93,6 @@
 
 ---
 
-![image5](images/prism_circle.svg)
-
-|     $y'(x)$     | $-x/y$ |
-| :-------------: | :----: |
-| Numer of arrows |  100   |
-|  Arrow length   |   7    |
-|   Arrow width   |   15   |
-| Color contrast  |   6    |
-|    Colormap     | prism  |
-
----
-
 ![image6](images/gnuplot_supernova.svg)
 
 |     $y'(x)$     | $\cos(x\cdot\tan(y+x/1.6))$ |
@@ -114,3 +102,39 @@
 |   Arrow width   |             15              |
 | Color contrast  |              3              |
 |    Colormap     |           gnuplot           |
+
+---
+
+![image5](images/cool_polarka.svg)
+
+|     $y'(x)$     | $\cos(xy)$ |
+| :-------------: | :--------: |
+| Numer of arrows |    121     |
+|  Arrow length   |     4      |
+|   Arrow width   |     12     |
+| Color contrast  |     5      |
+|    Colormap     |    cool    |
+
+---
+
+![image5](images/hot_sauron.svg)
+
+|     $y'(x)$     | $\tan(xy)$ |
+| :-------------: | :--------: |
+| Numer of arrows |    122     |
+|  Arrow length   |     20     |
+|   Arrow width   |     9      |
+| Color contrast  |     7      |
+|    Colormap     |    hot     |
+
+---
+
+![image5](images/prism_circle.svg)
+
+|     $y'(x)$     | $-x/y$ |
+| :-------------: | :----: |
+| Numer of arrows |  100   |
+|  Arrow length   |   7    |
+|   Arrow width   |   15   |
+| Color contrast  |   6    |
+|    Colormap     | prism  |
