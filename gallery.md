@@ -116,14 +116,14 @@
 
 ![image](images/inferno_sin.png)
 
-|            $y'(x)$            |  $\sin(x/(x+y)*tan(x-y/3))$   |
-| :---------------------------: | :---------------------------: |
-|        Numer of arrows        |              123              |
-|         Arrow length          |               6               |
-|          Arrow width          |              16               |
-|        Color contrast         |               2               |
-|           Colormap            |            inferno            |
-| [PNG](images/inferno_sin.png) | [SVG](images/inferno_sin.svg) |
+|            $y'(x)$            | $\sin(x\cdot\tan(x-y/3)/(x+y))$ |
+| :---------------------------: | :-----------------------------: |
+|        Numer of arrows        |               123               |
+|         Arrow length          |                6                |
+|          Arrow width          |               16                |
+|        Color contrast         |                2                |
+|           Colormap            |             inferno             |
+| [PNG](images/inferno_sin.png) |  [SVG](images/inferno_sin.svg)  |
 
 ---
 
