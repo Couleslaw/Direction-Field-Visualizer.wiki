@@ -124,20 +124,6 @@
 
 ---
 
-![image](images/png-border/gnuplot2_costan.png)
-
-|                   $y'(x)$                   |      $\cos(x\cdot\tan(y+x/1.6))$      |
-| :-----------------------------------------: | :-----------------------------------: |
-|               Numer of arrows               |                  150                  |
-|                Arrow length                 |                   4                   |
-|                 Arrow width                 |                  17                   |
-|               Color contrast                |                   3                   |
-|               Color precision               |                   1                   |
-|                  Colormap                   |               gnuplot2                |
-| [4k PNG](images/png-4k/gnuplot2_costan.png) | [SVG](images/svg/gnuplot2_costan.svg) |
-
----
-
 ![image](images/png-border/cool_runes.png)
 
 |                $y'(x)$                 |      $\tan(xy\cdot\cos(x))$      |
