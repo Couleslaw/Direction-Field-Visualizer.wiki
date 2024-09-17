@@ -62,7 +62,7 @@
 |              Arrow length               |                 5                 |
 |               Arrow width               |                 8                 |
 |             Color contrast              |                 4                 |
-|             Color precision             |                 5                 |
+|             Color precision             |                 7                 |
 |                Colormap                 |               RdPu                |
 | [4k PNG](images/png-4k/RdPu_tancos.png) | [SVG](images/svg/RdPu_tancos.svg) |
 
@@ -132,7 +132,7 @@
 |              Arrow length              |                5                 |
 |              Arrow width               |                11                |
 |             Color contrast             |                5                 |
-|            Color precision             |                5                 |
+|            Color precision             |                7                 |
 |                Colormap                |               cool               |
 | [4k PNG](images/png-4k/cool_runes.png) | [SVG](images/svg/cool_runes.svg) |
 
