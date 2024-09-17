@@ -1,0 +1,7 @@
+#!/bin/bash
+set -eu
+
+for x; do
+	./convert-to-png.sh -o png-border "$x"
+	./convert-to-wallpaper.sh -o png-4k "$x"
+done
