@@ -51,6 +51,7 @@
 ### Tracing a solution curve
 
 - To trace a solution curve, right-click and a solution passing through that point will be drawn
+- If you need to specify the initial condition exactly, you can do so by clicking the `Trace point` button and entering the $x$ and $y$ coordinates of the point
 - Erase all drawn curves by moving, left-clicking or changing the parameters of the plot
 - It is possible to change the width of the curve
 - The tracing algorithm automatically picks a suitable $dx$ step size, but you can set it manually if you uncheck `Auto trace dx`. Smaller $dx$ means better chance of detecting singularities but longer generation time
