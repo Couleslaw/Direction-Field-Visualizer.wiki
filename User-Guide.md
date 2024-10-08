@@ -133,7 +133,6 @@
     - $y' = y\ln(x) \quad\longrightarrow\quad  x=0$
     - $y' = \tan(x) \quad\longrightarrow\quad  \cos(x)=0$
   - What if there are multiple singularities? Just multiply them together!
-
     - $y' = y/x + \ln(\sin(y)) \quad\longrightarrow\quad x\sin(y)=0$
 
 - **No detection**
