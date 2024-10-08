@@ -2,15 +2,15 @@ You don't have to use these keybindings, (almost) everything can be done with th
 
 ## Basic Keybindings
 
-|  Key Combination  | Action                                 |
-| :---------------: | -------------------------------------- |
-|      `Enter`      | Confirm the differential equation      |
-|     `Ctrl+S`      | Save the figure                        |
-|     `Ctrl+T`      | Open `Trace settings`                  |
-| `Alt+Left/Right`  | Decrease / increase arrows by 5        |
-| `Ctrl+Plus/Minus` | Zoom in / out                          |
-|     `Alt+X/Y`     | Center plot on x-axis / y-axis         |
-|       `F1`        | Open the [User Guide](./User-Guide.md) |
+|  Key Combination  | Action                            |
+| :---------------: | --------------------------------- |
+|      `Enter`      | Confirm the differential equation |
+|     `Ctrl+S`      | Save the figure                   |
+|     `Ctrl+T`      | Open `Trace settings`             |
+| `Alt+Left/Right`  | Decrease / increase arrows by 5   |
+| `Ctrl+Plus/Minus` | Zoom in / out                     |
+|     `Alt+X/Y`     | Center plot on x-axis / y-axis    |
+|       `F1`        | Open the [User Guide](User-Guide) |
 
 ## Advanced Keybindings
 
