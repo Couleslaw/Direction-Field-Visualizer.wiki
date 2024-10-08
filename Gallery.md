@@ -40,6 +40,20 @@
 
 ---
 
+![image](images/png-border/gist_stern_peklo.png)
+
+|                   $y'(x)$                    | $\tan(x)+\ln(\mathop{\text{abs}}(y))/x$ |
+| :------------------------------------------: | :-------------------------------------: |
+|               Numer of arrows                |                   132                   |
+|                 Arrow length                 |                   20                    |
+|                 Arrow width                  |                    9                    |
+|                Color contrast                |                   13                    |
+|               Color precision                |                   10                    |
+|                   Colormap                   |               gist stern                |
+| [4k PNG](images/png-4k/gist_stern_peklo.png) | [SVG](images/svg/gist_stern_peklo.svg)  |
+
+---
+
 ![image](images/png-border/inferno_sun.png)
 
 |                 $y'(x)$                 |  $\sin(x\cdot\tan(x-y/3)/(x+y))$  |

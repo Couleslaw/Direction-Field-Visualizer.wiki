@@ -39,5 +39,5 @@ for x; do
 	echo "Converting $x to wallpaper..."
 	base=$( basename -s .svg $x )
 	magick -density 400 "$x" "${dir}/${base}.png"
-	mogrify -gravity NorthEast -crop 3764x2497+43+53 "${dir}/${base}.png"  #y=43/53 ruzne
+	mogrify -gravity NorthEast -crop 3764x2497+43+43 "${dir}/${base}.png"  #y=43/53 ruzne
 done
