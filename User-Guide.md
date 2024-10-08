@@ -84,6 +84,8 @@
 - To trace a solution curve, right-click and a solution passing through that point will be drawn
 - If you need to specify the initial condition exactly, you can do so by clicking the `Trace point` button and entering the $x$ and $y$ coordinates of the point
 - Erase all drawn curves by moving, left-clicking or changing the parameters of the plot
+- If you want to cancel the tracing, just left click or do any other action that would erase the curves
+- The `Trace Settings` button is disabled while the solution is being drawn
 
 ![trace example](images/docs/tracing_ex1.png)
 
