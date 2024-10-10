@@ -34,6 +34,7 @@
 
 - The graph can be moved by left-clicking and dragging
 - You can also zoom in and out using the scroll wheel
+- It is possible to lock the canvas and disable movement by clicking on the `Lock` button. You might want to do this when tracing a lot of curves to prevent accidental movement and therefore erasing the curves
 
 ### Exporting the figure
 
@@ -83,9 +84,8 @@
 
 - To trace a solution curve, right-click and a solution passing through that point will be drawn
 - If you need to specify the initial condition exactly, you can do so by clicking the `Trace point` button and entering the $x$ and $y$ coordinates of the point
-- Erase all drawn curves by moving, left-clicking or changing the parameters of the plot
-- If you want to cancel the tracing, just left click or do any other action that would erase the curves
-- The `Trace Settings` button is disabled while the solution is being drawn
+- Erase all drawn curves by moving, left-clicking, changing the parameters of the plot or by pressing `Ctrl+R` (like in reset)
+- If the tracing is taking too long, the Stop button will appear in the top right corner of the plot. You can stop the tracing by clicking it or by pressing the `ESC` key
 
 ![trace example](images/docs/tracing_ex1.png)
 
