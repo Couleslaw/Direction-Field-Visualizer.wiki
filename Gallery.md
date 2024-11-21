@@ -82,6 +82,20 @@
 
 ---
 
+![image](images/png-border/hot_spiderman.png)
+
+|                  $y'(x)$                  | $\sin(\ln(\mathop{\text{abs}}(y)))+\tan(xy)$ |
+| :---------------------------------------: | :------------------------------------------: |
+|              Numer of arrows              |                     150                      |
+|               Arrow length                |                      19                      |
+|                Arrow width                |                      1                       |
+|              Color contrast               |                      9                       |
+|              Color precision              |                      4                       |
+|                 Colormap                  |                     hot                      |
+| [4k PNG](images/png-4k/hot_spiderman.png) |     [SVG](images/svg/hot_spiderman.svg)      |
+
+---
+
 ![image](images/png-border/gray_tancos.png)
 
 |                 $y'(x)$                 |      $\tan(xy\cdot\cos(x))$       |
