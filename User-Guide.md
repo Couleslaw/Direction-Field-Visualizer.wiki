@@ -29,6 +29,9 @@
   - Use `pow` when raising to a fractional power. For example $x^{3/2}$ should be written as `pow(x, 3/2)`. `x**(3/2)` will not work.
 
 - Confirm the differential equation by pressing the `Enter` key or by clicking the `Graph` button.
+- In fact any valid python oneliner which returns a number can be used. You can for example do things like `y' = x/(0 if abs(x-y)<1 else y)` which produces the following plot:
+
+  ![example](images/docs/equation_example.svg)
 
 ### Movement in the figure
 
